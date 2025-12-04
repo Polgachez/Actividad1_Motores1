@@ -1,0 +1,13 @@
+# Directorios
+Library/
+Logs/
+Obj/
+Temp/
+.vs/
+
+# Configuración de Visual Studio / Unity
+.vsconfig
+
+# Archivos Assembly (Unity)
+Assembly-CSharp.csproj
+Assembly-CSharp-Editor.csproj
